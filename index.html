@@ -58,7 +58,7 @@
  ]
 }
 </script>
-<!-- KWOKI · generado el 2026-12-22 11:08 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
+<!-- KWOKI · generado el 2026-12-22 11:20 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
      No editar este archivo a mano: los cambios van en web/landing/partes/ y se vuelve a correr el programa. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,14 +107,17 @@ a{color:inherit;font-weight:700}
 .hogar h3{font-size:1.45rem}
 #reglas summary{font:700 1.2rem/1.3 Fredoka,Nunito,sans-serif;cursor:pointer}
 #reglas ol{margin:16px 0 0;padding-left:1.3em;display:grid;gap:10px;max-width:75ch}
-#reglas li{display:list-item;border:0;padding:0}
 #reglas>p{margin:14px 0 0}
 .casilla{display:flex;gap:10px;align-items:flex-start;font-weight:400}
 .casilla input{flex:none;width:24px;height:24px;min-height:0;margin:1px 0 0;accent-color:var(--tinta)}
 .hogar>p{margin:6px 0 14px}
-.hogar ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.hogar li{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:2px solid #E4E1D8;padding:10px 0}
-.hogar .boton{flex:none;font-size:1rem;padding:9px 14px;box-shadow:0 4px 0 var(--tinta);min-height:44px}
+.hogar ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.hogar ul li{display:flex;flex-direction:column;gap:10px}
+.hogar .foto{position:relative;background:var(--foto);aspect-ratio:1;border-radius:12px;overflow:hidden}
+.hogar .foto img{width:100%;height:100%;object-fit:cover}
+.hogar .foto small{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:6px;padding:1px 7px;font-size:.75rem}
+.hogar h4{font:600 1.05rem/1.25 Fredoka,Nunito,sans-serif;margin:0}
+.hogar .boton{margin-top:auto;text-align:center;font-size:1rem;padding:9px 14px;box-shadow:0 4px 0 var(--tinta);min-height:44px}
 .pieza.primera h3{font-size:1.45rem}
 .pieza.primera .dato{justify-content:center}
 .pieza.primera .precio{margin-top:0}
@@ -137,6 +140,14 @@ textarea{min-height:104px;resize:vertical}
 [aria-invalid=true]{border-color:var(--error);box-shadow:0 0 0 2px var(--error)}
 .falta{color:var(--error);font-weight:700;font-size:.95rem}
 .falta:empty{display:none}
+.ayuda{font-size:.93rem;color:var(--tenue)}
+input[type=file]{padding:0;border:0;background:none;color:transparent;cursor:pointer}
+input[type=file]::file-selector-button{font:600 1rem/1.2 Fredoka,Nunito,sans-serif;color:var(--tinta);background:var(--aqua);border:2px solid var(--tinta);border-radius:10px;padding:0 18px;min-height:48px;cursor:pointer}
+.zona .miniaturas{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.zona .miniaturas:empty{display:none}
+.miniaturas li{display:grid;gap:6px;width:104px}
+.miniaturas img{width:104px;height:104px;object-fit:cover;border:2px solid var(--tinta);border-radius:10px;background:#fff}
+.miniaturas button{font:700 .95rem Nunito,sans-serif;color:var(--tinta);background:#fff;border:2px solid var(--tinta);border-radius:8px;min-height:44px;cursor:pointer}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .privado{font-size:.93rem;color:var(--tenue)}
 .plan-b{background:#fff;border:2px solid var(--tinta);border-radius:12px;padding:16px;display:grid;gap:12px}
@@ -148,7 +159,7 @@ textarea{min-height:104px;resize:vertical}
 footer{padding:28px 0 36px;color:var(--tenue);font-size:.95rem}
 footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media (max-width:960px){.lista{grid-template-columns:repeat(3,minmax(0,1fr))}.pieza.primera{grid-column:1/-1;grid-row:auto;flex-direction:row;align-items:center}.pieza.primera .foto,.pieza.primera .dato{flex:1 1 50%;min-width:0}.zona .marco{grid-template-columns:1fr;gap:24px}}
-@media (max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.portada{grid-template-columns:1fr}.portada .foto{display:none}.portada .logo{width:170px}.pieza.idea{grid-column:1/-1}.pieza.idea .dato{padding:16px 4px 16px 16px}.hogar{padding:16px}.hogar ul{grid-template-columns:1fr}.pieza .dato{padding:11px}.pieza .foto small{left:5px;bottom:5px;font-size:.7rem}}
+@media (max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.portada{grid-template-columns:1fr}.portada .foto{display:none}.portada .logo{width:170px}.pieza.idea{grid-column:1/-1}.pieza.idea .dato{padding:16px 4px 16px 16px}.hogar{padding:16px}.hogar ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}.hogar .foto small{left:5px;bottom:5px;font-size:.7rem}.pieza .dato{padding:11px}.pieza .foto small{left:5px;bottom:5px;font-size:.7rem}}
 @media (max-width:480px){.pieza.idea{flex-direction:column-reverse}.pieza.idea .dato{flex:none;padding:4px 16px 18px}.pieza.idea img{width:min(74%,260px);align-self:center}.pieza.primera{flex-direction:column;align-items:stretch}.pieza.primera .foto{flex:none}.pieza.primera .dato{flex:none}form{grid-template-columns:1fr;padding:18px 16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.boton:active{transform:none}}
 </style>
@@ -196,10 +207,10 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
     <h3>Para el hogar u oficina</h3>
     <p>También podemos hacer estas piezas. El precio depende del tamaño y los colores: cuéntanos qué necesitas.</p>
     <ul>
-<li>Portavasos de diferentes estilos<a class="boton" href="#pedir" data-producto="Portavasos de diferentes estilos" aria-label="Preguntar por: Portavasos de diferentes estilos">Preguntar</a></li>
-<li>Organizadores decorativos: botes, cajas, tableros de pared y cuadros<a class="boton" href="#pedir" data-producto="Organizadores decorativos: botes, cajas, tableros de pared y cuadros" aria-label="Preguntar por: Organizadores decorativos: botes, cajas, tableros de pared y cuadros">Preguntar</a></li>
-<li>Llavero soporte para celular<a class="boton" href="#pedir" data-producto="Llavero soporte para celular" aria-label="Preguntar por: Llavero soporte para celular">Preguntar</a></li>
-<li>Soporte para celular, varios estilos<a class="boton" href="#pedir" data-producto="Soporte para celular, varios estilos" aria-label="Preguntar por: Soporte para celular, varios estilos">Preguntar</a></li>
+<li><div class="foto"><img src="img/hogar-portavasos.webp" alt="Portavasos de diferentes estilos" width="600" height="600" loading="lazy"><small>Imagen ilustrativa</small></div><h4>Portavasos de diferentes estilos</h4><a class="boton" href="#pedir" data-producto="Portavasos de diferentes estilos" aria-label="Preguntar por: Portavasos de diferentes estilos">Preguntar</a></li>
+<li><div class="foto"><img src="img/hogar-organizadores.webp" alt="Organizadores decorativos: botes, cajas, tableros de pared y cuadros" width="600" height="600" loading="lazy"><small>Imagen ilustrativa</small></div><h4>Organizadores decorativos: botes, cajas, tableros de pared y cuadros</h4><a class="boton" href="#pedir" data-producto="Organizadores decorativos: botes, cajas, tableros de pared y cuadros" aria-label="Preguntar por: Organizadores decorativos: botes, cajas, tableros de pared y cuadros">Preguntar</a></li>
+<li><div class="foto"><img src="img/hogar-llavero-soporte.webp" alt="Llavero soporte para celular" width="600" height="600" loading="lazy"><small>Imagen ilustrativa</small></div><h4>Llavero soporte para celular</h4><a class="boton" href="#pedir" data-producto="Llavero soporte para celular" aria-label="Preguntar por: Llavero soporte para celular">Preguntar</a></li>
+<li><div class="foto"><img src="img/hogar-soportes.webp" alt="Soporte para celular, varios estilos" width="600" height="600" loading="lazy"><small>Imagen ilustrativa</small></div><h4>Soporte para celular, varios estilos</h4><a class="boton" href="#pedir" data-producto="Soporte para celular, varios estilos" aria-label="Preguntar por: Soporte para celular, varios estilos">Preguntar</a></li>
     </ul>
   </div>
   <details class="hogar" id="reglas">
@@ -262,11 +273,12 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
         <div class="campo"><label for="grabado">Nombre, letra o emoji <i>(opcional)</i></label><input id="grabado" name="grabado" maxlength="60"></div>
         <div class="campo"><label for="fecha">¿Para cuándo? <i>(opcional)</i></label><input id="fecha" name="fecha" type="date"></div>
         <div class="campo ancho"><label for="detalles" id="t-detalles">Más detalles <i>(opcional)</i></label><textarea id="detalles" name="detalles" maxlength="600" aria-describedby="e-detalles"></textarea><span class="falta" id="e-detalles"></span></div>
+        <div class="campo ancho" hidden><label for="fotos">Imágenes de tu idea <i>(opcional)</i></label><span class="ayuda" id="a-fotos">Un dibujo, una foto o un ejemplo de lo que imaginas. Hasta 3 imágenes. Con eso vemos si podemos crearlo.</span><input id="fotos" type="file" accept="image/jpeg,image/png,image/webp" multiple aria-describedby="a-fotos e-fotos"><span class="falta" id="e-fotos" role="status"></span><ul class="miniaturas" id="miniaturas" aria-label="Imágenes que vas a mandar"></ul></div>
         <div class="campo"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" maxlength="80" autocomplete="name" required aria-describedby="e-nombre"><span class="falta" id="e-nombre"></span></div>
         <div class="campo"><label for="contacto">Tu correo o teléfono</label><input id="contacto" name="contacto" maxlength="100" required aria-describedby="e-contacto"><span class="falta" id="e-contacto"></span></div>
         <div class="campo ancho" id="c-reglas" hidden><label class="casilla" for="reglas-ok"><input id="reglas-ok" name="reglas" type="checkbox" value="sí" aria-describedby="e-reglas-ok"><span>Acepto las <a href="#reglas">reglas del concurso</a> y soy mayor de edad, o soy el papá, la mamá o el encargado de quien tuvo la idea.</span></label><span class="falta" id="e-reglas-ok"></span></div>
         <div class="trampa" aria-hidden="true"><label for="sitio">No llenar</label><input id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
-        <p class="ancho privado">Usamos tus datos solo para responder esta solicitud. Si eres menor de edad, pídele a un adulto que la llene.</p>
+        <p class="ancho privado">Usamos lo que nos mandas solo para responder esta solicitud. Si eres menor de edad, pídele a un adulto que la llene.</p>
         <div class="ancho"><button class="boton" id="enviar" type="submit">Enviar solicitud</button></div>
         <div class="ancho plan-b" id="plan-b" role="status" hidden>
           <p id="plan-b-texto"></p>
@@ -276,7 +288,7 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
       </form>
       <div class="gracias" id="gracias" role="status" tabindex="-1" hidden>
         <h3 id="gracias-titulo">Recibimos tu solicitud</h3>
-        <p><span id="gracias-texto">Te respondemos en unos 3 días al contacto que nos dejaste.</span> Si quieres agregar algo, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p>
+        <p><span id="gracias-texto">Te respondemos en unos 3 días al contacto que nos dejaste.</span> <b id="gracias-fotos" hidden>Tus imágenes no nos llegaron completas: mándalas a hola@kwokitoys.com, por favor.</b> Si quieres agregar algo, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p>
       </div>
       <noscript><p style="margin-top:16px">Para hacer tu solicitud, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p></noscript>
     </div>
@@ -307,6 +319,50 @@ function ajustar() {
 $('producto').addEventListener('change', ajustar);
 ajustar();
 
+// Imágenes: se achican aquí mismo a JPEG. Al volver a dibujarlas se pierde también la ubicación GPS de la foto.
+const MAX_FOTOS = 3, LADO = 1600;
+let fotos = [], preparando = Promise.resolve();
+async function achicar(archivo) {
+  const url = URL.createObjectURL(archivo);
+  try {
+    const img = new Image();
+    img.src = url;
+    await img.decode();
+    const f = Math.min(1, LADO / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(img.naturalWidth * f)); c.height = Math.max(1, Math.round(img.naturalHeight * f));
+    const x = c.getContext('2d');
+    x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); // lo transparente queda blanco, no negro
+    x.drawImage(img, 0, 0, c.width, c.height);
+    const datos = c.toDataURL('image/jpeg', 0.82);
+    if (!datos.startsWith('data:image/jpeg')) throw new Error('sin imagen');
+    return datos;
+  } finally { URL.revokeObjectURL(url); }
+}
+function pintarFotos() {
+  $('miniaturas').replaceChildren(...fotos.map((datos, i) => {
+    const li = document.createElement('li'), img = document.createElement('img'), b = document.createElement('button');
+    img.src = datos; img.alt = 'Imagen ' + (i + 1);
+    b.type = 'button'; b.textContent = 'Quitar'; b.setAttribute('aria-label', 'Quitar la imagen ' + (i + 1));
+    b.addEventListener('click', () => { fotos.splice(i, 1); marcar('fotos', ''); pintarFotos(); $('plan-b').hidden = true; $('fotos').focus(); });
+    li.append(img, b);
+    return li;
+  }));
+}
+async function agregarFotos(elegidas) {
+  let aviso = '';
+  for (const a of elegidas) {
+    if (fotos.length >= MAX_FOTOS) { aviso = 'Puedes mandar hasta 3 imágenes. Quita una si quieres cambiarla.'; break; }
+    try { fotos.push(await achicar(a)); } catch (_) { aviso = 'No pudimos abrir «' + a.name + '». Prueba con una foto JPG o PNG.'; }
+  }
+  marcar('fotos', aviso); pintarFotos();
+}
+$('fotos').addEventListener('change', () => {
+  const elegidas = [...$('fotos').files];
+  $('fotos').value = ''; // las elegidas se ven abajo, en miniatura
+  preparando = preparando.then(() => agregarFotos(elegidas));
+});
+
 function marcar(id, texto) {
   $('e-' + id).textContent = texto;
   if (texto) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid');
@@ -332,7 +388,7 @@ function resumen(d) {
     ['Detalles', d.detalles], ['Pide', d.nombre], ['Contacto', d.contacto]].filter((x) => x[1]).map((x) => x[0] + ': ' + x[1]).join('\n');
 }
 function planB(d, texto) {
-  $('plan-b-texto').textContent = texto;
+  $('plan-b-texto').textContent = texto + (fotos.length ? ' Adjunta también tus imágenes: no van incluidas en el texto.' : '');
   $('resumen').textContent = resumen(d);
   $('abrir-correo').href = 'mailto:hola@kwokitoys.com?subject=' + encodeURIComponent('Solicitud: ' + d.producto) + '&body=' + encodeURIComponent(resumen(d).replace(/\n/g, '\r\n'));
   $('plan-b').hidden = false;
@@ -350,12 +406,17 @@ form.addEventListener('submit', async (e) => {
   delete d.reglas;
   if (!ENVIO) { planB(d, 'Falta un paso: manda este texto a hola@kwokitoys.com desde tu correo.'); return; }
   $('enviar').disabled = true; $('enviar').textContent = 'Enviando…';
+  await preparando;
+  const mandadas = fotos.length;
+  if (mandadas) d.fotos = fotos.map((f) => f.split(',')[1]);
   const corte = new AbortController();
-  const reloj = setTimeout(() => corte.abort(), 25000);
+  const reloj = setTimeout(() => corte.abort(), mandadas ? 90000 : 25000);
   try {
     // Texto simple: así el navegador no pide permiso previo, que Google Apps Script no contesta.
     const r = await fetch(ENVIO, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d), signal: corte.signal });
-    if (!(await r.json()).ok) throw new Error('rechazada');
+    const respuesta = await r.json();
+    if (!respuesta.ok) throw new Error('rechazada');
+    $('gracias-fotos').hidden = !mandadas || respuesta.fotos === mandadas;
     if (concurso) { $('gracias-titulo').textContent = '¡Tu idea ya está participando!'; $('gracias-texto').textContent = 'Si es la ganadora del mes, te avisamos en los primeros 7 días del mes siguiente, al contacto que nos dejaste.'; }
     form.hidden = true; $('gracias').hidden = false; $('gracias').focus();
   } catch (_) {
