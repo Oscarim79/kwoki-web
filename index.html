@@ -58,7 +58,7 @@
  ]
 }
 </script>
-<!-- KWOKI · generado el 2026-12-21 15:30 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
+<!-- KWOKI · generado el 2026-12-22 10:20 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
      No editar este archivo a mano: los cambios van en web/landing/partes/ y se vuelve a correr el programa. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,6 +103,8 @@ a{color:inherit;font-weight:700}
 .pieza.primera .foto img{position:absolute;inset:0}
 .pieza.idea{background:var(--aqua);justify-content:center}
 .pieza.primera h3{font-size:1.45rem}
+.pieza.primera .dato{justify-content:center}
+.pieza.primera .precio{margin-top:0}
 .pieza.primera .boton{background:#fff}
 .pieza.primera .boton:hover{background:var(--aqua)}
 .pieza.primera .aviso{font-size:.92rem;font-weight:700}
@@ -132,9 +134,9 @@ textarea{min-height:104px;resize:vertical}
 [hidden]{display:none!important}
 footer{padding:28px 0 36px;color:var(--tenue);font-size:.95rem}
 footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media (max-width:960px){.lista{grid-template-columns:repeat(3,minmax(0,1fr))}.pieza.primera{grid-column:1/-1;grid-row:auto;flex-direction:row}.pieza.primera .foto,.pieza.primera .dato{flex:1 1 50%;min-width:0}.pieza.primera .foto{aspect-ratio:auto;min-height:240px}.zona .marco{grid-template-columns:1fr;gap:24px}}
+@media (max-width:960px){.lista{grid-template-columns:repeat(3,minmax(0,1fr))}.pieza.primera{grid-column:1/-1;grid-row:auto;flex-direction:row;align-items:center}.pieza.primera .foto,.pieza.primera .dato{flex:1 1 50%;min-width:0}.zona .marco{grid-template-columns:1fr;gap:24px}}
 @media (max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.portada{grid-template-columns:1fr}.portada .foto{display:none}.portada .logo{width:170px}.pieza .dato{padding:11px}.pieza .foto small{left:5px;bottom:5px;font-size:.7rem}}
-@media (max-width:480px){.pieza.primera{flex-direction:column}.pieza.primera .foto{aspect-ratio:4/3;min-height:0;flex:none}.pieza.primera .dato{flex:none}form{grid-template-columns:1fr;padding:18px 16px}}
+@media (max-width:480px){.pieza.primera{flex-direction:column;align-items:stretch}.pieza.primera .foto{flex:none}.pieza.primera .dato{flex:none}form{grid-template-columns:1fr;padding:18px 16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.boton:active{transform:none}}
 </style>
 </head>
@@ -151,18 +153,26 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
 <main>
 <section class="marco seccion" aria-labelledby="t-piezas">
   <h2 id="t-piezas">Lo que puedes pedir</h2>
-  <p class="bajada">Las fotos son imágenes ilustrativas hechas con IA: el color y el acabado de tu pieza pueden variar. Los precios no incluyen envío.</p>
+  <p class="bajada">Las fotos con nuestro logo son de piezas que ya hicimos. Las que dicen «Imagen ilustrativa» están hechas con IA. El color y el acabado de tu pieza pueden variar. Los precios no incluyen envío.</p>
   <ul class="lista">
-<li class="pieza primera"><div class="foto"><img src="img/clicker.webp" alt="Clicker con letra o emoji" width="720" height="720"><small>Imagen ilustrativa</small></div><div class="dato"><span class="aviso">Lo que más estamos haciendo</span><h3>Clicker con letra o emoji</h3><p>Lo aprietas y hace clic. Q10 con una letra; cada letra más suma Q5.</p><span class="precio">Desde Q10</span><a class="boton" href="#pedir" data-producto="Clicker con letra o emoji" aria-label="Lo quiero: Clicker con letra o emoji">Lo quiero</a></div></li>
-<li class="pieza"><div class="foto"><img src="img/clicker-dumpling.webp" alt="Clicker dumpling" width="720" height="720"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Clicker dumpling</h3><p>Un dumpling en su canastita que hace clic. Con argolla.</p><span class="precio">Q25</span><a class="boton" href="#pedir" data-producto="Clicker dumpling" aria-label="Lo quiero: Clicker dumpling">Lo quiero</a></div></li>
-<li class="pieza"><div class="foto"><img src="img/clicker-papas.webp" alt="Clicker papas fritas" width="720" height="720"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Clicker papas fritas</h3><p>Una cajita de papas que hace clic. Con argolla.</p><span class="precio">Q20</span><a class="boton" href="#pedir" data-producto="Clicker papas fritas" aria-label="Lo quiero: Clicker papas fritas">Lo quiero</a></div></li>
-<li class="pieza"><div class="foto"><img src="img/clicker-mantequilla.webp" alt="Clicker mantequilla" width="720" height="720"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Clicker mantequilla</h3><p>Una barrita de mantequilla que hace clic. Con argolla.</p><span class="precio">Q20</span><a class="boton" href="#pedir" data-producto="Clicker mantequilla" aria-label="Lo quiero: Clicker mantequilla">Lo quiero</a></div></li>
-<li class="pieza"><div class="foto"><img src="img/camaleon.webp" alt="Llavero camaleón" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Llavero camaleón</h3><p>De un solo color, el que tú elijas. Con argolla.</p><span class="precio">Q15</span><a class="boton" href="#pedir" data-producto="Llavero camaleón" aria-label="Lo quiero: Llavero camaleón">Lo quiero</a></div></li>
+<li class="pieza primera"><div class="foto"><img src="img/real-clicker.webp" alt="Clicker con letra o emoji" width="1000" height="1000"></div><div class="dato"><span class="aviso">Lo que más estamos haciendo</span><h3>Clicker con letra o emoji</h3><p>Lo aprietas y hace clic. Q10 con una letra; cada letra más suma Q5.</p><span class="precio">Desde Q10</span><a class="boton" href="#pedir" data-producto="Clicker con letra o emoji" aria-label="Lo quiero: Clicker con letra o emoji">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-dumpling.webp" alt="Clicker dumpling" width="1000" height="1000"></div><div class="dato"><h3>Clicker dumpling</h3><p>Un dumpling en su canastita que hace clic. Con argolla.</p><span class="precio">Q25</span><a class="boton" href="#pedir" data-producto="Clicker dumpling" aria-label="Lo quiero: Clicker dumpling">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-papas.webp" alt="Clicker papas fritas" width="1000" height="1000"></div><div class="dato"><h3>Clicker papas fritas</h3><p>Una cajita de papas que hace clic. Con argolla.</p><span class="precio">Q20</span><a class="boton" href="#pedir" data-producto="Clicker papas fritas" aria-label="Lo quiero: Clicker papas fritas">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-macarron.webp" alt="Clicker macarrón" width="1000" height="1000"></div><div class="dato"><h3>Clicker macarrón</h3><p>Un macarrón de colores que hace clic.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Clicker macarrón" aria-label="Lo quiero: Clicker macarrón">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-vasito.webp" alt="Clicker vasito" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Clicker vasito</h3><p>Un vasito con pajilla y carita feliz. Aprietas la tapa y hace clic.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Clicker vasito" aria-label="Lo quiero: Clicker vasito">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-helado.webp" alt="Clicker helado" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Clicker helado</h3><p>Un helado en su cono que hace clic.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Clicker helado" aria-label="Lo quiero: Clicker helado">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-dulce.webp" alt="Clicker dulce" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Clicker dulce</h3><p>Un dulce de rayas rojas y blancas que hace clic.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Clicker dulce" aria-label="Lo quiero: Clicker dulce">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-clicker-gatito.webp" alt="Clicker gatito" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Clicker gatito</h3><p>Un gatito de colores que hace clic.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Clicker gatito" aria-label="Lo quiero: Clicker gatito">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-camaleon.webp" alt="Llavero camaleón" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Llavero camaleón</h3><p>De un solo color, el que tú elijas. Con argolla.</p><span class="precio">Q15</span><a class="boton" href="#pedir" data-producto="Llavero camaleón" aria-label="Lo quiero: Llavero camaleón">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-animalitos.webp" alt="Animalitos flexi" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Animalitos flexi</h3><p>Gatito, perrito, delfín o ajolote. Se doblan y se menean.</p><span class="precio">Desde Q25</span><a class="boton" href="#pedir" data-producto="Animalitos flexi" aria-label="Lo quiero: Animalitos flexi">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-helado-grande.webp" alt="Helado grande" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Helado grande</h3><p>Un cono de helado grande, para decorar o regalar.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Helado grande" aria-label="Lo quiero: Helado grande">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-arbolitos.webp" alt="Arbolito de Navidad" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Arbolito de Navidad</h3><p>En zigzag y con estrella, rojo o verde. Pídelo con tiempo para la próxima Navidad.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Arbolito de Navidad" aria-label="Lo quiero: Arbolito de Navidad">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/real-nacimiento.webp" alt="Nacimiento" width="1000" height="1000" loading="lazy"></div><div class="dato"><h3>Nacimiento</h3><p>Con su pesebre y su estrella. Pídelo con tiempo para la próxima Navidad.</p><span class="precio">Te confirmamos el precio</span><a class="boton" href="#pedir" data-producto="Nacimiento" aria-label="Lo quiero: Nacimiento">Lo quiero</a></div></li>
+<li class="pieza"><div class="foto"><img src="img/clicker-mantequilla.webp" alt="Clicker mantequilla" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Clicker mantequilla</h3><p>Una barrita de mantequilla que hace clic. Con argolla.</p><span class="precio">Q20</span><a class="boton" href="#pedir" data-producto="Clicker mantequilla" aria-label="Lo quiero: Clicker mantequilla">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/spinner.webp" alt="Llavero spinner" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Llavero spinner</h3><p>Engranajes que giran, para manos inquietas.</p><span class="precio">Desde Q25</span><a class="boton" href="#pedir" data-producto="Llavero spinner" aria-label="Lo quiero: Llavero spinner">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/llavero-nombre.webp" alt="Llavero con tu nombre" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Llavero con tu nombre</h3><p>En dos colores y con el nombre que tú quieras.</p><span class="precio">Desde Q20</span><a class="boton" href="#pedir" data-producto="Llavero con tu nombre" aria-label="Lo quiero: Llavero con tu nombre">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/mundo-llavero.webp" alt="Llavero Kwoki" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Llavero Kwoki</h3><p>Nuestro quokka en 4.5 cm, con argolla.</p><span class="precio">Desde Q25</span><a class="boton" href="#pedir" data-producto="Llavero Kwoki" aria-label="Lo quiero: Llavero Kwoki">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/kwoki-hero.webp" alt="Kwoki de escritorio" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Kwoki de escritorio</h3><p>De 6 a 8 cm, con los brazos abiertos pidiendo su abrazo.</p><span class="precio">Desde Q40</span><a class="boton" href="#pedir" data-producto="Kwoki de escritorio" aria-label="Lo quiero: Kwoki de escritorio">Lo quiero</a></div></li>
-<li class="pieza"><div class="foto"><img src="img/animalitos.webp" alt="Animalitos flexi" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Animalitos flexi</h3><p>Pulpo, gecko o babosa que se doblan y se menean.</p><span class="precio">Desde Q25</span><a class="boton" href="#pedir" data-producto="Animalitos flexi" aria-label="Lo quiero: Animalitos flexi">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/ajolote.webp" alt="Ajolote articulado" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Ajolote articulado</h3><p>Flexible y de colores. Mide unos 10 cm.</p><span class="precio">Desde Q40</span><a class="boton" href="#pedir" data-producto="Ajolote articulado" aria-label="Lo quiero: Ajolote articulado">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/eventos.webp" alt="Recuerdos para eventos" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Recuerdos para eventos</h3><p>Con nombre o con tu logo. Pídelos con tiempo.</p><span class="precio">Desde Q15 c/u, desde 50 piezas</span><a class="boton" href="#pedir" data-producto="Recuerdos para eventos" aria-label="Lo quiero: Recuerdos para eventos">Lo quiero</a></div></li>
     <li class="pieza idea"><div class="dato"><h3>¿Tienes otra idea?</h3><p>Cuéntanos qué te imaginas y te decimos si podemos hacerlo.</p><span class="precio"></span><a class="boton" href="#pedir" data-producto="Otra idea">Contar mi idea</a></div></li>
@@ -184,13 +194,21 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
 <option>Clicker con letra o emoji</option>
 <option>Clicker dumpling</option>
 <option>Clicker papas fritas</option>
-<option>Clicker mantequilla</option>
+<option>Clicker macarrón</option>
+<option>Clicker vasito</option>
+<option>Clicker helado</option>
+<option>Clicker dulce</option>
+<option>Clicker gatito</option>
 <option>Llavero camaleón</option>
+<option>Animalitos flexi</option>
+<option>Helado grande</option>
+<option>Arbolito de Navidad</option>
+<option>Nacimiento</option>
+<option>Clicker mantequilla</option>
 <option>Llavero spinner</option>
 <option>Llavero con tu nombre</option>
 <option>Llavero Kwoki</option>
 <option>Kwoki de escritorio</option>
-<option>Animalitos flexi</option>
 <option>Ajolote articulado</option>
 <option>Recuerdos para eventos</option>
           <option>Otra idea</option></select><span class="falta" id="e-producto"></span></div>
