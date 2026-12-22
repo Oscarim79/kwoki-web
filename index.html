@@ -58,7 +58,7 @@
  ]
 }
 </script>
-<!-- KWOKI · generado el 2026-12-22 11:02 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
+<!-- KWOKI · generado el 2026-12-22 11:04 por web/landing/herramientas/publicar_sitio.py desde el repo Koala (privado).
      No editar este archivo a mano: los cambios van en web/landing/partes/ y se vuelve a correr el programa. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,9 +102,15 @@ a{color:inherit;font-weight:700}
 .pieza.primera .foto{flex:none}
 .pieza.primera .foto img{position:absolute;inset:0}
 .pieza.idea{grid-column:span 3;background:var(--aqua);justify-content:center}
-.pieza.idea .boton{align-self:flex-start}.pieza.idea .dato{flex:none}.pieza.idea h3{font-size:1.45rem}
+.pieza.idea .aviso{font-size:.92rem;font-weight:700}.pieza.idea .dato>p{max-width:60ch}.pieza.idea .boton{align-self:flex-start;margin-top:6px}.pieza.idea .enlaces{margin-top:8px}.pieza.idea .dato{flex:none}.pieza.idea h3{font-size:1.45rem}
 .hogar{margin-top:20px;background:#fff;border:3px solid var(--tinta);border-radius:18px;padding:22px}
 .hogar h3{font-size:1.45rem}
+#reglas summary{font:700 1.2rem/1.3 Fredoka,Nunito,sans-serif;cursor:pointer}
+#reglas ol{margin:16px 0 0;padding-left:1.3em;display:grid;gap:10px;max-width:75ch}
+#reglas li{display:list-item;border:0;padding:0}
+#reglas>p{margin:14px 0 0}
+.casilla{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.casilla input{flex:none;width:24px;height:24px;min-height:0;margin:1px 0 0;accent-color:var(--tinta)}
 .hogar>p{margin:6px 0 14px}
 .hogar ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
 .hogar li{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:2px solid #E4E1D8;padding:10px 0}
@@ -142,7 +148,7 @@ textarea{min-height:104px;resize:vertical}
 footer{padding:28px 0 36px;color:var(--tenue);font-size:.95rem}
 footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media (max-width:960px){.lista{grid-template-columns:repeat(3,minmax(0,1fr))}.pieza.primera{grid-column:1/-1;grid-row:auto;flex-direction:row;align-items:center}.pieza.primera .foto,.pieza.primera .dato{flex:1 1 50%;min-width:0}.zona .marco{grid-template-columns:1fr;gap:24px}}
-@media (max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.portada{grid-template-columns:1fr}.portada .foto{display:none}.portada .logo{width:170px}.pieza.idea{grid-column:auto}.hogar{padding:16px}.hogar ul{grid-template-columns:1fr}.pieza .dato{padding:11px}.pieza .foto small{left:5px;bottom:5px;font-size:.7rem}}
+@media (max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.portada{grid-template-columns:1fr}.portada .foto{display:none}.portada .logo{width:170px}.pieza.idea{grid-column:1/-1}.hogar{padding:16px}.hogar ul{grid-template-columns:1fr}.pieza .dato{padding:11px}.pieza .foto small{left:5px;bottom:5px;font-size:.7rem}}
 @media (max-width:480px){.pieza.primera{flex-direction:column;align-items:stretch}.pieza.primera .foto{flex:none}.pieza.primera .dato{flex:none}form{grid-template-columns:1fr;padding:18px 16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.boton:active{transform:none}}
 </style>
@@ -184,7 +190,7 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
 <li class="pieza"><div class="foto"><img src="img/mundo-llavero.webp" alt="Llavero Kwoki" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Llavero Kwoki</h3><p>Nuestro quokka en 4.5 cm, con argolla.</p><span class="precio">Desde Q25</span><a class="boton" href="#pedir" data-producto="Llavero Kwoki" aria-label="Lo quiero: Llavero Kwoki">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/kwoki-hero.webp" alt="Kwoki de escritorio" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Kwoki de escritorio</h3><p>De 6 a 8 cm, con los brazos abiertos pidiendo su abrazo.</p><span class="precio">Desde Q40</span><a class="boton" href="#pedir" data-producto="Kwoki de escritorio" aria-label="Lo quiero: Kwoki de escritorio">Lo quiero</a></div></li>
 <li class="pieza"><div class="foto"><img src="img/eventos.webp" alt="Recuerdos para eventos" width="720" height="720" loading="lazy"><small>Imagen ilustrativa</small></div><div class="dato"><h3>Recuerdos para eventos</h3><p>Con nombre o con tu logo. Pídelos con tiempo.</p><span class="precio">Desde Q15 c/u, desde 50 piezas</span><a class="boton" href="#pedir" data-producto="Recuerdos para eventos" aria-label="Lo quiero: Recuerdos para eventos">Lo quiero</a></div></li>
-    <li class="pieza idea"><div class="dato"><h3>¿Tienes otra idea?</h3><p>Cuéntanos qué te imaginas y te decimos si podemos hacerlo.</p><span class="precio"></span><a class="boton" href="#pedir" data-producto="Otra idea">Contar mi idea</a></div></li>
+    <li class="pieza idea" id="concurso"><div class="dato"><span class="aviso">Concurso de ideas</span><h3>¿Tienes una idea? ¡Hagámosla realidad!</h3><p>Cada mes elegimos una idea y se la imprimimos gratis a quien la mandó. Participar no cuesta nada. El primer cierre es el 31 de enero de 2027.</p><a class="boton" href="#pedir" data-producto="Concurso de ideas">Participar con mi idea</a><p class="enlaces"><a href="#reglas">Leer las reglas</a> · <a href="#pedir" data-producto="Otra idea">Prefiero encargarla</a></p></div></li>
   </ul>
   <div class="hogar">
     <h3>Para el hogar u oficina</h3>
@@ -196,6 +202,20 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
 <li>Soporte para celular, varios estilos<a class="boton" href="#pedir" data-producto="Soporte para celular, varios estilos" aria-label="Preguntar por: Soporte para celular, varios estilos">Preguntar</a></li>
     </ul>
   </div>
+  <details class="hogar" id="reglas">
+    <summary>Reglas del concurso de ideas</summary>
+    <ol>
+      <li><b>Cómo participar.</b> Manda tu idea con el formulario de esta página, en la opción «Concurso de ideas». Es gratis, no tienes que comprar nada y puedes mandar varias.</li>
+      <li><b>Fechas.</b> Hay una idea ganadora por mes en enero, febrero y marzo de 2027. Cada mes cierra el último día. Las ideas que lleguen en diciembre de 2026 participan en enero.</li>
+      <li><b>Cómo elegimos.</b> La familia KWOKI escoge la idea que más le guste y que se pueda hacer en nuestra impresora. No es un sorteo. Le avisamos al ganador en los primeros 7 días del mes siguiente, al correo o teléfono que nos dejó.</li>
+      <li><b>Premio.</b> Una pieza impresa en 3D de la idea ganadora, de hasta 10 cm y hasta cuatro colores. Podemos ajustar el diseño para que se pueda imprimir. No se cambia por dinero.</li>
+      <li><b>Entrega.</b> En persona, en Guatemala, o por envío. El envío lo paga el ganador.</li>
+      <li><b>Tu idea.</b> Debe ser tuya, no copiada de alguien más. Al mandarla nos das permiso de fabricarla y venderla, aunque no gane y sin pago de por medio.</li>
+      <li><b>Menores de edad.</b> La idea la manda su papá, su mamá o un encargado, con sus propios datos de contacto.</li>
+      <li><b>Tu nombre y tus fotos.</b> Solo los publicamos si nos das permiso.</li>
+    </ol>
+    <p>¿Dudas? Escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p>
+  </details>
 </section>
 <section class="zona" id="pedir" aria-labelledby="t-pedir">
   <div class="marco">
@@ -236,14 +256,15 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
 <option>Organizadores decorativos: botes, cajas, tableros de pared y cuadros</option>
 <option>Llavero soporte para celular</option>
 <option>Soporte para celular, varios estilos</option>
-          <option>Otra idea</option></select><span class="falta" id="e-producto"></span></div>
+          <option>Otra idea</option><option>Concurso de ideas</option></select><span class="falta" id="e-producto"></span></div>
         <div class="campo"><label for="cantidad">¿Cuántas piezas?</label><input id="cantidad" name="cantidad" type="number" inputmode="numeric" min="1" max="1000" value="1" required aria-describedby="e-cantidad"><span class="falta" id="e-cantidad"></span></div>
         <div class="campo"><label for="color">Colores <i>(opcional)</i></label><input id="color" name="color" maxlength="80"></div>
         <div class="campo"><label for="grabado">Nombre, letra o emoji <i>(opcional)</i></label><input id="grabado" name="grabado" maxlength="60"></div>
         <div class="campo"><label for="fecha">¿Para cuándo? <i>(opcional)</i></label><input id="fecha" name="fecha" type="date"></div>
-        <div class="campo ancho"><label for="detalles">Más detalles <i>(opcional)</i></label><textarea id="detalles" name="detalles" maxlength="600" aria-describedby="e-detalles"></textarea><span class="falta" id="e-detalles"></span></div>
+        <div class="campo ancho"><label for="detalles" id="t-detalles">Más detalles <i>(opcional)</i></label><textarea id="detalles" name="detalles" maxlength="600" aria-describedby="e-detalles"></textarea><span class="falta" id="e-detalles"></span></div>
         <div class="campo"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" maxlength="80" autocomplete="name" required aria-describedby="e-nombre"><span class="falta" id="e-nombre"></span></div>
         <div class="campo"><label for="contacto">Tu correo o teléfono</label><input id="contacto" name="contacto" maxlength="100" required aria-describedby="e-contacto"><span class="falta" id="e-contacto"></span></div>
+        <div class="campo ancho" id="c-reglas" hidden><label class="casilla" for="reglas-ok"><input id="reglas-ok" name="reglas" type="checkbox" value="sí" aria-describedby="e-reglas-ok"><span>Acepto las <a href="#reglas">reglas del concurso</a> y soy mayor de edad, o soy el papá, la mamá o el encargado de quien tuvo la idea.</span></label><span class="falta" id="e-reglas-ok"></span></div>
         <div class="trampa" aria-hidden="true"><label for="sitio">No llenar</label><input id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
         <p class="ancho privado">Usamos tus datos solo para responder esta solicitud. Si eres menor de edad, pídele a un adulto que la llene.</p>
         <div class="ancho"><button class="boton" id="enviar" type="submit">Enviar solicitud</button></div>
@@ -254,8 +275,8 @@ footer .marco{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-bet
         </div>
       </form>
       <div class="gracias" id="gracias" role="status" tabindex="-1" hidden>
-        <h3>Recibimos tu solicitud</h3>
-        <p>Te respondemos en unos 3 días al contacto que nos dejaste. Si quieres agregar algo, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p>
+        <h3 id="gracias-titulo">Recibimos tu solicitud</h3>
+        <p><span id="gracias-texto">Te respondemos en unos 3 días al contacto que nos dejaste.</span> Si quieres agregar algo, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p>
       </div>
       <noscript><p style="margin-top:16px">Para hacer tu solicitud, escríbenos a <a href="mailto:hola@kwokitoys.com">hola@kwokitoys.com</a>.</p></noscript>
     </div>
@@ -269,21 +290,37 @@ const $ = (id) => document.getElementById(id);
 const form = $('solicitud');
 const hoy = new Date();
 $('fecha').min = [hoy.getFullYear(), String(hoy.getMonth() + 1).padStart(2, '0'), String(hoy.getDate()).padStart(2, '0')].join('-');
-document.querySelectorAll('[data-producto]').forEach((a) => a.addEventListener('click', () => { $('producto').value = a.dataset.producto; marcar('producto', ''); }));
+document.querySelectorAll('[data-producto]').forEach((a) => a.addEventListener('click', () => { $('producto').value = a.dataset.producto; marcar('producto', ''); ajustar(); }));
+document.querySelectorAll('a[href="#reglas"]').forEach((a) => a.addEventListener('click', () => { $('reglas').open = true; }));
+if (location.hash === '#reglas') $('reglas').open = true;
+
+const CONCURSO = 'Concurso de ideas';
+// En el concurso no se piden cantidad, grabado ni fecha; sí la idea y aceptar las reglas.
+function ajustar() {
+  const c = $('producto').value === CONCURSO;
+  for (const id of ['cantidad', 'grabado', 'fecha']) $(id).closest('.campo').hidden = c;
+  $('c-reglas').hidden = !c;
+  $('t-detalles').innerHTML = c ? 'Cuéntanos tu idea' : 'Más detalles <i>(opcional)</i>';
+  $('enviar').textContent = c ? 'Mandar mi idea' : 'Enviar solicitud';
+  marcar('detalles', ''); marcar('reglas-ok', '');
+}
+$('producto').addEventListener('change', ajustar);
+ajustar();
 
 function marcar(id, texto) {
   $('e-' + id).textContent = texto;
   if (texto) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid');
 }
 function revisar(d) {
-  const n = Number(d.cantidad);
+  const n = Number(d.cantidad), c = d.producto === CONCURSO;
   const correo = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.contacto);
   const cifras = d.contacto.replace(/\D/g, '').length;
   const telefono = /^[\d\s()+.-]+$/.test(d.contacto) && cifras >= 8 && cifras <= 15;
   const faltas = {
     producto: d.producto ? '' : 'Elige qué te gustaría.',
-    cantidad: Number.isInteger(n) && n >= 1 && n <= 1000 ? '' : 'Escribe un número del 1 al 1000.',
-    detalles: d.producto === 'Otra idea' && !d.detalles ? 'Cuéntanos tu idea para saber si podemos hacerla.' : '',
+    cantidad: c || Number.isInteger(n) && n >= 1 && n <= 1000 ? '' : 'Escribe un número del 1 al 1000.',
+    detalles: (c || d.producto === 'Otra idea') && !d.detalles ? 'Cuéntanos tu idea para saber si podemos hacerla.' : '',
+    'reglas-ok': c && !d.reglas ? 'Para participar, acepta las reglas.' : '',
     nombre: d.nombre ? '' : 'Escribe tu nombre.',
     contacto: correo || telefono ? '' : 'Escribe un correo completo o un teléfono de 8 dígitos.',
   };
@@ -308,6 +345,9 @@ form.addEventListener('submit', async (e) => {
   new FormData(form).forEach((v, k) => { d[k] = String(v).trim(); });
   const mal = revisar(d);
   if (mal) { $(mal).focus(); return; }
+  const concurso = d.producto === CONCURSO;
+  if (concurso) { d.producto = CONCURSO + ' (aceptó las reglas)'; delete d.cantidad; delete d.grabado; delete d.fecha; }
+  delete d.reglas;
   if (!ENVIO) { planB(d, 'Falta un paso: manda este texto a hola@kwokitoys.com desde tu correo.'); return; }
   $('enviar').disabled = true; $('enviar').textContent = 'Enviando…';
   const corte = new AbortController();
@@ -316,11 +356,12 @@ form.addEventListener('submit', async (e) => {
     // Texto simple: así el navegador no pide permiso previo, que Google Apps Script no contesta.
     const r = await fetch(ENVIO, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d), signal: corte.signal });
     if (!(await r.json()).ok) throw new Error('rechazada');
+    if (concurso) { $('gracias-titulo').textContent = '¡Tu idea ya está participando!'; $('gracias-texto').textContent = 'Si es la ganadora del mes, te avisamos en los primeros 7 días del mes siguiente, al contacto que nos dejaste.'; }
     form.hidden = true; $('gracias').hidden = false; $('gracias').focus();
   } catch (_) {
     planB(d, 'No pudimos confirmar el envío. Manda este texto a hola@kwokitoys.com desde tu correo y así no se pierde.');
   } finally {
-    clearTimeout(reloj); $('enviar').disabled = false; $('enviar').textContent = 'Enviar solicitud';
+    clearTimeout(reloj); $('enviar').disabled = false; $('enviar').textContent = concurso ? 'Mandar mi idea' : 'Enviar solicitud';
   }
 });
 $('copiar').addEventListener('click', async () => {
